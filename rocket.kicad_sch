@@ -2417,7 +2417,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "raketa:BME280"
+		(symbol "rocket:BME280"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2563,7 +2563,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "raketa:ESP32_30Pin"
+		(symbol "rocket:ESP32_30Pin"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3450,7 +3450,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "raketa:MPU_6050"
+		(symbol "rocket:MPU_6050"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3670,7 +3670,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "raketa:Micro_SD_card_reader"
+		(symbol "rocket:Micro_SD_card_reader"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3854,7 +3854,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "raketa:StepUp_B6284_2A"
+		(symbol "rocket:StepUp_B6284_2A"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5274,7 +5274,7 @@
 		(uuid "faf9b4f4-aa59-4583-a4ea-915af0ee1370")
 	)
 	(symbol
-		(lib_id "raketa:StepUp_B6284_2A")
+		(lib_id "rocket:StepUp_B6284_2A")
 		(at 133.35 41.91 270)
 		(unit 1)
 		(body_style 1)
@@ -5526,7 +5526,7 @@
 		)
 	)
 	(symbol
-		(lib_id "raketa:MPU_6050")
+		(lib_id "rocket:MPU_6050")
 		(at 76.2 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -5894,7 +5894,7 @@
 		)
 	)
 	(symbol
-		(lib_id "raketa:BME280")
+		(lib_id "rocket:BME280")
 		(at 109.22 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -5980,7 +5980,7 @@
 		)
 	)
 	(symbol
-		(lib_id "raketa:ESP32_30Pin")
+		(lib_id "rocket:ESP32_30Pin")
 		(at 114.3 99.695 0)
 		(unit 1)
 		(body_style 1)
@@ -6405,7 +6405,7 @@
 		)
 	)
 	(symbol
-		(lib_id "raketa:Micro_SD_card_reader")
+		(lib_id "rocket:Micro_SD_card_reader")
 		(at 147.32 152.4 0)
 		(unit 1)
 		(body_style 1)
