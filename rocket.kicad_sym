@@ -8,8 +8,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
-			(at 0 6.096 0)
+		(property "Reference" "A"
+			(at 9.398 1.778 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18,18 +18,18 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 0 0 0)
+		(property "Value" "BME280_Module"
+			(at 14.732 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 0 0 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 0 -21.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -39,8 +39,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 0 0 0)
+		(property "Datasheet" "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf"
+			(at 0 -23.876 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -61,20 +61,39 @@
 				)
 			)
 		)
+		(property "ki_keywords" "BME280, Barometric module, Pressure, I2C"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "BME280_1_1"
 			(rectangle
-				(start -3.81 5.08)
-				(end 3.81 -5.08)
+				(start -7.62 7.62)
+				(end 7.62 -7.62)
 				(stroke
 					(width 0)
 					(type solid)
 				)
 				(fill
-					(type none)
+					(type background)
+				)
+			)
+			(text "I2C 0x76"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
 				)
 			)
 			(pin power_in line
-				(at -6.35 3.81 0)
+				(at 0 10.16 270)
 				(length 2.54)
 				(name "VIN"
 					(effects
@@ -92,7 +111,7 @@
 				)
 			)
 			(pin power_in line
-				(at -6.35 1.27 0)
+				(at 0 -10.16 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -109,8 +128,8 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -6.35 -1.27 0)
+			(pin input line
+				(at -10.16 2.54 0)
 				(length 2.54)
 				(name "SCL"
 					(effects
@@ -128,7 +147,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -6.35 -3.81 0)
+				(at -10.16 -2.54 0)
 				(length 2.54)
 				(name "SDA"
 					(effects
@@ -154,8 +173,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
-			(at 0 28.956 0)
+		(property "Reference" "A"
+			(at 0 30.988 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -164,8 +183,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 0 0 0)
+		(property "Value" "ESP32_DevKit_V1"
+			(at 0 28.702 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -174,19 +193,19 @@
 				)
 			)
 		)
-		(property "Footprint" "ESP32_30pin"
-			(at 0 26.416 0)
+		(property "Footprint" "rocket:ESP32_DevKit_V1"
+			(at 0 -27.686 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(color 194 194 0 1)
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 0 0 0)
+		(property "Datasheet" "https://documentation.espressif.com/esp32_datasheet_en.pdf?utm_source=chatgpt.com"
+			(at 0 -29.972 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -207,9 +226,20 @@
 				)
 			)
 		)
+		(property "ki_keywords" "ESP32, devkit, MCU, microcontoller"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "ESP32_30Pin_0_1"
 			(circle
-				(center -7.62 21.59)
+				(center -7.62 23.495)
 				(radius 1.27)
 				(stroke
 					(width 0)
@@ -232,7 +262,7 @@
 			)
 			(polyline
 				(pts
-					(xy -4.4475 19.6825) (xy -4.4475 20.9525)
+					(xy -4.4475 21.5875) (xy -4.4475 22.8575)
 				)
 				(stroke
 					(width 0)
@@ -244,7 +274,7 @@
 			)
 			(polyline
 				(pts
-					(xy -4.445 20.955) (xy -4.445 23.495)
+					(xy -4.445 22.86) (xy -4.445 25.4)
 				)
 				(stroke
 					(width 0)
@@ -255,9 +285,9 @@
 				)
 			)
 			(arc
-				(start -1.9 19.675)
-				(mid -2.2742 18.7792)
-				(end -3.17 18.405)
+				(start -1.9 21.58)
+				(mid -2.2742 20.6842)
+				(end -3.17 20.31)
 				(stroke
 					(width 0)
 					(type default)
@@ -267,9 +297,9 @@
 				)
 			)
 			(arc
-				(start -3.1775 18.4125)
-				(mid -4.0748 18.7852)
-				(end -4.4475 19.6825)
+				(start -3.1775 20.3175)
+				(mid -4.0748 20.6902)
+				(end -4.4475 21.5875)
 				(stroke
 					(width 0)
 					(type default)
@@ -280,55 +310,7 @@
 			)
 			(polyline
 				(pts
-					(xy -1.9075 19.6825) (xy -1.9075 20.9525)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.905 22.225) (xy -1.905 20.955)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -0.635 23.495)
-				(mid 0.2623 23.1223)
-				(end 0.635 22.225)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -1.9125 22.2325)
-				(mid -1.5383 23.1283)
-				(end -0.6425 23.5025)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.6325 19.6825) (xy 0.6325 20.9525)
+					(xy -1.9075 21.5875) (xy -1.9075 22.8575)
 				)
 				(stroke
 					(width 0)
@@ -340,7 +322,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0.635 22.225) (xy 0.635 20.955)
+					(xy -1.905 24.13) (xy -1.905 22.86)
 				)
 				(stroke
 					(width 0)
@@ -351,9 +333,9 @@
 				)
 			)
 			(arc
-				(start 3.18 19.675)
-				(mid 2.8058 18.7792)
-				(end 1.91 18.405)
+				(start -0.635 25.4)
+				(mid 0.2623 25.0273)
+				(end 0.635 24.13)
 				(stroke
 					(width 0)
 					(type default)
@@ -363,9 +345,9 @@
 				)
 			)
 			(arc
-				(start 1.9025 18.4125)
-				(mid 1.0052 18.7852)
-				(end 0.6325 19.6825)
+				(start -1.9125 24.1375)
+				(mid -1.5383 25.0333)
+				(end -0.6425 25.4075)
 				(stroke
 					(width 0)
 					(type default)
@@ -376,7 +358,7 @@
 			)
 			(polyline
 				(pts
-					(xy 3.1725 19.6825) (xy 3.1725 20.9525)
+					(xy 0.6325 21.5875) (xy 0.6325 22.8575)
 				)
 				(stroke
 					(width 0)
@@ -388,7 +370,55 @@
 			)
 			(polyline
 				(pts
-					(xy 3.175 22.225) (xy 3.175 20.955)
+					(xy 0.635 24.13) (xy 0.635 22.86)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 3.18 21.58)
+				(mid 2.8058 20.6842)
+				(end 1.91 20.31)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.9025 20.3175)
+				(mid 1.0052 20.6902)
+				(end 0.6325 21.5875)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.1725 21.5875) (xy 3.1725 22.8575)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.175 24.13) (xy 3.175 22.86)
 				)
 				(stroke
 					(width 0)
@@ -410,9 +440,9 @@
 				)
 			)
 			(arc
-				(start 4.445 23.495)
-				(mid 5.3423 23.1223)
-				(end 5.715 22.225)
+				(start 4.445 25.4)
+				(mid 5.3423 25.0273)
+				(end 5.715 24.13)
 				(stroke
 					(width 0)
 					(type default)
@@ -422,9 +452,9 @@
 				)
 			)
 			(arc
-				(start 3.1675 22.2325)
-				(mid 3.5417 23.1283)
-				(end 4.4375 23.5025)
+				(start 3.1675 24.1375)
+				(mid 3.5417 25.0333)
+				(end 4.4375 25.4075)
 				(stroke
 					(width 0)
 					(type default)
@@ -435,7 +465,7 @@
 			)
 			(polyline
 				(pts
-					(xy 5.715 22.225) (xy 5.715 20.955)
+					(xy 5.715 24.13) (xy 5.715 22.86)
 				)
 				(stroke
 					(width 0)
@@ -447,7 +477,7 @@
 			)
 			(polyline
 				(pts
-					(xy 5.715 20.955) (xy 5.715 18.415)
+					(xy 5.715 22.86) (xy 5.715 20.32)
 				)
 				(stroke
 					(width 0)
@@ -458,7 +488,7 @@
 				)
 			)
 			(circle
-				(center 8.89 21.59)
+				(center 8.89 23.495)
 				(radius 1.27)
 				(stroke
 					(width 0)
@@ -479,19 +509,19 @@
 					(type none)
 				)
 			)
-			(rectangle
-				(start 11.43 24.765)
-				(end -10.16 -23.495)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 		)
 		(symbol "ESP32_30Pin_1_1"
+			(rectangle
+				(start -10.16 26.67)
+				(end 11.43 -23.495)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(pin power_in line
 				(at -12.7 -17.145 0)
 				(length 2.54)
@@ -672,7 +702,7 @@
 					)
 				)
 			)
-			(pin bidirectional line
+			(pin input line
 				(at -12.7 8.255 0)
 				(length 2.54)
 				(name "GPIO35"
@@ -690,7 +720,7 @@
 					)
 				)
 			)
-			(pin bidirectional line
+			(pin input line
 				(at -12.7 10.795 0)
 				(length 2.54)
 				(name "GPIO34"
@@ -708,10 +738,10 @@
 					)
 				)
 			)
-			(pin bidirectional line
+			(pin input line
 				(at -12.7 13.335 0)
 				(length 2.54)
-				(name "GPIO39"
+				(name "GPIO39/VN"
 					(effects
 						(font
 							(size 0.7874 0.7874)
@@ -726,10 +756,10 @@
 					)
 				)
 			)
-			(pin bidirectional line
+			(pin input line
 				(at -12.7 15.875 0)
 				(length 2.54)
-				(name "GPIO36"
+				(name "GPIO36/VP"
 					(effects
 						(font
 							(size 0.7874 0.7874)
@@ -744,7 +774,7 @@
 					)
 				)
 			)
-			(pin bidirectional line
+			(pin input line
 				(at -12.7 18.415 0)
 				(length 2.54)
 				(name "EN"
@@ -891,7 +921,7 @@
 			(pin bidirectional line
 				(at 13.97 0.635 180)
 				(length 2.54)
-				(name "GPIO5"
+				(name "GPIO5/CS"
 					(effects
 						(font
 							(size 0.7874 0.7874)
@@ -909,7 +939,7 @@
 			(pin bidirectional line
 				(at 13.97 3.175 180)
 				(length 2.54)
-				(name "GPIO18"
+				(name "GPIO18/SCK"
 					(effects
 						(font
 							(size 0.7874 0.7874)
@@ -927,7 +957,7 @@
 			(pin bidirectional line
 				(at 13.97 5.715 180)
 				(length 2.54)
-				(name "GPIO19"
+				(name "GPIO19/MISO"
 					(effects
 						(font
 							(size 0.7874 0.7874)
@@ -945,7 +975,7 @@
 			(pin bidirectional line
 				(at 13.97 8.255 180)
 				(length 2.54)
-				(name "GPIO21"
+				(name "GPIO21/SDA"
 					(effects
 						(font
 							(size 0.7874 0.7874)
@@ -963,7 +993,7 @@
 			(pin bidirectional line
 				(at 13.97 10.795 180)
 				(length 2.54)
-				(name "GPIO3"
+				(name "GPIO3/RX0"
 					(effects
 						(font
 							(size 0.7874 0.7874)
@@ -981,7 +1011,7 @@
 			(pin bidirectional line
 				(at 13.97 13.335 180)
 				(length 2.54)
-				(name "GPIO1"
+				(name "GPIO1/TX0"
 					(effects
 						(font
 							(size 0.7874 0.7874)
@@ -999,7 +1029,7 @@
 			(pin bidirectional line
 				(at 13.97 15.875 180)
 				(length 2.54)
-				(name "GPIO22"
+				(name "GPIO22/SCL"
 					(effects
 						(font
 							(size 0.7874 0.7874)
@@ -1017,7 +1047,7 @@
 			(pin bidirectional line
 				(at 13.97 18.415 180)
 				(length 2.54)
-				(name "GPIO23"
+				(name "GPIO23/MOSI"
 					(effects
 						(font
 							(size 0.7874 0.7874)
@@ -1041,8 +1071,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
-			(at 0 13.462 0)
+		(property "Reference" "A"
+			(at 10.668 1.016 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1052,7 +1082,7 @@
 			)
 		)
 		(property "Value" "MPU-6050"
-			(at 0.254 11.43 0)
+			(at 15.24 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1061,8 +1091,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 0 0 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
+			(at 0 -24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1072,8 +1102,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 0 0 0)
+		(property "Datasheet" "https://cdn.sparkfun.com/datasheets/Sensors/Accelerometers/RM-MPU-6000A.pdf"
+			(at 0 -26.416 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -1094,22 +1124,39 @@
 				)
 			)
 		)
-		(symbol "MPU_6050_0_1"
-			(rectangle
-				(start -5.08 10.16)
-				(end 5.08 -10.16)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
+		(property "ki_keywords" "MPU6050, Gyroscope, Accelerometer, I2C"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
 		(symbol "MPU_6050_1_1"
+			(rectangle
+				(start -8.89 8.89)
+				(end 8.89 -11.43)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(text "I2C\n0x68/0x69"
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
 			(pin power_in line
-				(at -7.62 8.89 0)
+				(at 0 11.43 270)
 				(length 2.54)
 				(name "VCC"
 					(effects
@@ -1127,7 +1174,7 @@
 				)
 			)
 			(pin power_in line
-				(at -7.62 6.35 0)
+				(at 0 -13.97 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -1145,7 +1192,7 @@
 				)
 			)
 			(pin input line
-				(at -7.62 3.81 0)
+				(at -11.43 7.62 0)
 				(length 2.54)
 				(name "SCL"
 					(effects
@@ -1163,7 +1210,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -7.62 1.27 0)
+				(at -11.43 5.08 0)
 				(length 2.54)
 				(name "SDA"
 					(effects
@@ -1181,7 +1228,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -7.62 -1.27 0)
+				(at -11.43 0 0)
 				(length 2.54)
 				(name "XDA"
 					(effects
@@ -1198,8 +1245,8 @@
 					)
 				)
 			)
-			(pin output line
-				(at -7.62 -3.81 0)
+			(pin open_collector line
+				(at -11.43 -2.54 0)
 				(length 2.54)
 				(name "XCL"
 					(effects
@@ -1217,7 +1264,7 @@
 				)
 			)
 			(pin input line
-				(at -7.62 -6.35 0)
+				(at -11.43 -7.62 0)
 				(length 2.54)
 				(name "AD0"
 					(effects
@@ -1235,7 +1282,7 @@
 				)
 			)
 			(pin output line
-				(at -7.62 -8.89 0)
+				(at -11.43 -10.16 0)
 				(length 2.54)
 				(name "INT"
 					(effects
@@ -1255,197 +1302,13 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "Micro_SD_card_reader"
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
-			(at 0 13.208 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MicroSD Card Module"
-			(at 0.508 10.668 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "Micro_SD_card_reader_0_1"
-			(rectangle
-				(start -6.35 8.89)
-				(end 6.35 -8.89)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "Micro_SD_card_reader_1_1"
-			(pin input line
-				(at -8.89 6.35 0)
-				(length 2.54)
-				(name "CS"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -8.89 3.81 0)
-				(length 2.54)
-				(name "SCK"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -8.89 1.27 0)
-				(length 2.54)
-				(name "MOSI"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -8.89 -1.27 0)
-				(length 2.54)
-				(name "MISO"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -8.89 -3.81 0)
-				(length 2.54)
-				(name "VCC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -8.89 -6.35 0)
-				(length 2.54)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
 	(symbol "StepUp_B6284_2A"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
+		(property "Reference" "A"
 			(at 0 11.176 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1455,7 +1318,7 @@
 				)
 			)
 		)
-		(property "Value" "StepUp_B6284_2A"
+		(property "Value" "MT3608_Boost_Module"
 			(at 0 9.144 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1498,20 +1361,45 @@
 				)
 			)
 		)
-		(symbol "StepUp_B6284_2A_0_1"
+		(property "ki_keywords" "Step up, Boost, Converter, DC-DC"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "StepUp_B6284_2A_1_1"
 			(rectangle
 				(start -8.89 7.62)
 				(end 8.89 -6.35)
 				(stroke
 					(width 0)
-					(type default)
+					(type solid)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
-		)
-		(symbol "StepUp_B6284_2A_1_1"
+			(text "5.3V Out"
+				(at -0.254 -0.254 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(text "DC/DC Boost"
+				(at 0 1.778 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
 			(pin power_in line
 				(at -11.43 5.08 0)
 				(length 2.54)
@@ -1530,7 +1418,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin passive line
 				(at -11.43 -3.81 0)
 				(length 2.54)
 				(name "VIN-"
@@ -1566,7 +1454,7 @@
 					)
 				)
 			)
-			(pin power_out line
+			(pin passive line
 				(at 11.43 -3.81 180)
 				(length 2.54)
 				(name "OUT-"
