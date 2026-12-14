@@ -1,0 +1,79 @@
+(footprint "MPU6050_Module"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -7.874 -3.913 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0bdb4c9e-a026-4edb-ba3f-653a76a3c1b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "MPU6050_Module"
+		(at -7.874 -2.413 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "08f7f314-8c85-4b06-b794-22add9c6cfe5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "08799c92-de07-4e29-b7d2-a8e60e07650f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2548174a-8b25-4410-a454-9b4e426efb6e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "${REFERENCE}"
+		(at -7.874 -0.913 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "feb32b06-50fa-4347-b537-773f24ad0ce5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1e1c889d-1422-4c32-b6bc-7fba26280f5f")
+	)
+	(embedded_fonts no)
+)
