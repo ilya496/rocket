@@ -4,10 +4,10 @@
 	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
-		(at 0 -0.5 0)
+		(at -15.494 -13.668 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "06d07db2-0120-460a-80f5-a22a2c837fdd")
+		(uuid "29c8e0ab-07dc-4378-905d-e501fa6ab8af")
 		(effects
 			(font
 				(size 1 1)
@@ -16,10 +16,10 @@
 		)
 	)
 	(property "Value" "ESP32_DevKit_V1"
-		(at 0 1 0)
+		(at -15.494 -12.168 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "0990de5a-26f5-4064-b4a2-4f657d805cc1")
+		(uuid "73b72883-dec8-40df-9384-c0c452b49392")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d482ec1a-54df-442c-9699-ea244d01598d")
+		(uuid "dbb8374b-4913-43b3-99ce-27fb5e033ba3")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9a5fb4c4-5522-4e1d-9018-1355139d38ce")
+		(uuid "29f3f460-b0e3-436a-b34e-a067e8fa74e6")
 		(effects
 			(font
 				(size 1 1)
@@ -56,10 +56,10 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_text user "${REFERENCE}"
-		(at 0 2.5 0)
+		(at -15.494 -10.668 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "e0dbb1f3-d8da-439d-89af-489cd331b8c4")
+		(uuid "b47b23a2-8eaa-4dde-8986-66428ecfb781")
 		(effects
 			(font
 				(size 1 1)
