@@ -5255,12 +5255,6 @@
 		(uuid "82d65f42-6d5f-4ca9-8027-ac4c9854bde6")
 	)
 	(junction
-		(at 96.52 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "83bc8472-0a35-418d-b6a8-75f4736867dd")
-	)
-	(junction
 		(at 167.64 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5301,12 +5295,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b9f60482-29cf-4a26-ab09-ab5f85b03874")
-	)
-	(junction
-		(at 96.52 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c693e1cb-a7ad-4924-9207-c25cd2ed1d8c")
 	)
 	(junction
 		(at 118.11 33.02)
@@ -5462,16 +5450,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 87.63) (xy 96.52 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07c826a6-5def-40b3-ab14-33fedf98a8ac")
-	)
-	(wire
-		(pts
 			(xy 203.2 73.66) (xy 203.2 77.47)
 		)
 		(stroke
@@ -5509,16 +5487,6 @@
 			(type default)
 		)
 		(uuid "11ae92c6-6288-4a04-95ec-77201b4943d4")
-	)
-	(wire
-		(pts
-			(xy 96.52 80.01) (xy 99.06 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1660dd03-31e3-4f38-a02d-03ad9b93a710")
 	)
 	(wire
 		(pts
@@ -5622,6 +5590,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 74.93) (xy 96.52 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fc3e5f7-4aa8-4296-9051-b2ba34fbee71")
+	)
+	(wire
+		(pts
 			(xy 154.94 34.29) (xy 154.94 33.02)
 		)
 		(stroke
@@ -5669,16 +5647,6 @@
 			(type default)
 		)
 		(uuid "4d63f9c2-6e67-4812-8a05-dd9b11db2227")
-	)
-	(wire
-		(pts
-			(xy 93.98 80.01) (xy 96.52 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4edaa8be-7ab3-4252-9747-ea30af2829cf")
 	)
 	(wire
 		(pts
@@ -5892,16 +5860,6 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 74.93) (xy 96.52 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89871ebb-ad87-4448-b924-27f04e240377")
-	)
-	(wire
-		(pts
 			(xy 73.66 26.67) (xy 73.66 36.83)
 		)
 		(stroke
@@ -5919,6 +5877,16 @@
 			(type default)
 		)
 		(uuid "91c3f32c-e628-445d-b642-8feb6a46307f")
+	)
+	(wire
+		(pts
+			(xy 96.52 86.36) (xy 96.52 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9301721a-9814-46fd-bdeb-b8d927677cf1")
 	)
 	(wire
 		(pts
@@ -6039,16 +6007,6 @@
 			(type default)
 		)
 		(uuid "a1c78dda-eeef-489c-95ff-3b55a5a21cee")
-	)
-	(wire
-		(pts
-			(xy 99.06 87.63) (xy 96.52 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5c58cb3-bdda-4234-973d-2182ce694b8f")
 	)
 	(wire
 		(pts
@@ -6212,16 +6170,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 80.01) (xy 99.06 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c646a4d8-078b-45e2-8ca2-2cd560549009")
-	)
-	(wire
-		(pts
 			(xy 73.66 95.25) (xy 78.74 95.25)
 		)
 		(stroke
@@ -6299,26 +6247,6 @@
 			(type default)
 		)
 		(uuid "d609a5fd-aa7c-4f06-b8ff-8f70885c375e")
-	)
-	(wire
-		(pts
-			(xy 99.06 87.63) (xy 99.06 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9f1f804-2439-47fe-a46d-55da96be614f")
-	)
-	(wire
-		(pts
-			(xy 96.52 87.63) (xy 93.98 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dab0d8cc-99ff-4934-a510-10d5c2620a5b")
 	)
 	(wire
 		(pts
@@ -9117,111 +9045,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N4007")
-		(at 93.98 83.82 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "50378df7-3b15-49c9-921b-5e1c2eb17ca4")
-		(property "Reference" "D4"
-			(at 91.44 82.5499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1N4007"
-			(at 91.44 85.0899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
-			(at 98.425 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.vishay.com/docs/88503/1n4001.pdf"
-			(at 93.98 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1000V 1A General Purpose Rectifier Diode, DO-41"
-			(at 93.98 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 93.98 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 93.98 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a113d606-7729-445c-9bc8-7ba3c43c47c1")
-		)
-		(pin "1"
-			(uuid "cab1983b-55ad-4ace-9643-4a061bfa63fb")
-		)
-		(instances
-			(project "rocket"
-				(path "/457928a3-7c6b-4399-b8c1-9142abec9cc5"
-					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 203.2 81.28 0)
 		(unit 1)
@@ -9619,7 +9442,7 @@
 	)
 	(symbol
 		(lib_id "Device:Buzzer")
-		(at 101.6 83.82 0)
+		(at 99.06 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9630,7 +9453,7 @@
 		(fields_autoplaced yes)
 		(uuid "6b62f875-e3f9-4a2d-b89c-9fbc02707fbc")
 		(property "Reference" "BZ1"
-			(at 105.41 82.5499 0)
+			(at 102.87 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9641,7 +9464,7 @@
 			)
 		)
 		(property "Value" "Buzzer"
-			(at 105.41 85.0899 0)
+			(at 102.87 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9652,7 +9475,7 @@
 			)
 		)
 		(property "Footprint" "Buzzer_Beeper:Buzzer_12x9.5RM7.6"
-			(at 100.965 81.28 90)
+			(at 98.425 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9663,7 +9486,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.965 81.28 90)
+			(at 98.425 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9674,7 +9497,7 @@
 			)
 		)
 		(property "Description" "Buzzer, polarized"
-			(at 101.6 83.82 0)
+			(at 99.06 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
